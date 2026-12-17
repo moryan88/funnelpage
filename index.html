@@ -216,6 +216,21 @@ a.btn,a.btn:visited,a.btn:hover,a.btn:active,a.btn:focus{color:#000}
 }
 html body .rv{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease,background .2s,border-color .2s;transition-delay:var(--d,0s)}
 html body .rv.in{opacity:1;transform:none}
+
+.qgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.week{padding:22px 24px 20px;border-radius:28px;background:var(--g);color:var(--o);box-shadow:0 30px 60px -30px rgba(20,43,34,.7)}
+.wkh{display:flex;align-items:center;gap:12px;padding-bottom:14px}
+.wkh svg{box-sizing:content-box;flex:none;width:22px;height:24px;padding:7px 8px;border-radius:12px;background:var(--d);color:var(--gb)}
+.wkh b{font:800 18px Montserrat,ui-sans-serif,sans-serif;letter-spacing:-.01em}
+.wkh span{margin-left:auto;font-size:13px;font-weight:700;color:var(--gt)}
+.week ul{margin:0;padding:0;list-style:none}
+.week li{display:grid;grid-template-columns:44px minmax(0,1fr) 26px;align-items:center;gap:12px;padding:12px 0;border-top:1px solid rgba(246,241,231,.14)}
+.week li b{font:800 14px Montserrat,ui-sans-serif,sans-serif;color:var(--gt)}
+.week li span{font-size:15px}
+.week li i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--t);color:#000;font-size:12px;font-style:normal;font-weight:800}
+.wkf{display:flex;justify-content:space-between;gap:12px;padding-top:14px;border-top:1px solid rgba(246,241,231,.14);font-size:14px;font-weight:600;color:var(--l)}
+@media(max-width:820px){.qgrid{grid-template-columns:1fr;gap:32px}}
+.sms .cl{align-self:center;max-width:none;padding:5px 12px;border-radius:999px;background:rgba(36,71,58,.1);color:var(--g);font:700 12px Montserrat,ui-sans-serif,sans-serif}
 </style>
 </head>
 <body>
@@ -235,7 +250,7 @@ html body .rv.in{opacity:1;transform:none}
 <h1>Meta ads that put <span class="hl">seated appointments</span> on your calendar.</h1>
 <p class="sub">Ads, follow-up and booking, all handled. You just run the estimates.</p></div>
 <div class="hact"><a class="btn" href="#book">Book a strategy call</a>
-<p class="meta">A 30-minute call</p></div>
+<p class="meta">A quick 15-minute call</p></div>
 <div class="hv" id="video"><div class="vid" data-src=""><button class="play" type="button" aria-label="Play the intro video"><svg viewBox="-6 -8 58 62" aria-hidden="true"><use href="#gh"/></svg><i></i><span>Watch the intro</span></button></div></div>
 <ul class="checks"><li>You pay per seated appointment</li><li>Your ad account</li></ul>
 </div>
@@ -260,7 +275,7 @@ html body .rv.in{opacity:1;transform:none}
 <p class="lead">Five steps. You only show up for the last one.</p>
 <ol class="steps">
 <li><div class="sx"><span class="who">Handled by me</span><h3>Meta ads</h3><p>I run Meta ads that reach homeowners in your service area who are ready to look at cabinet refacing.</p></div><div class="vz ad"><div class="ah"><b>Your Company</b><span>Sponsored</span></div><p>New kitchen look, without the full remodel.</p><em>Get a quote</em></div></li>
-<li><div class="sx"><span class="who">Handled by me</span><h3>Automation</h3><p>Every inquiry gets a fast reply, and the ones who aren’t serious are filtered out before they reach you.</p></div><div class="vz sms"><span class="bu">Hi Mark, thanks for requesting a quote. Do you own the home?</span><span class="bc">Yes, I do.</span></div></li>
+<li><div class="sx"><span class="who">Handled by me</span><h3>Instant follow-up</h3><p>The moment a homeowner requests a quote, they get a text from me, then a call. Emails keep going until they book.</p></div><div class="vz sms"><span class="bu">Hi Mark, thanks for requesting a quote. Do you own the home?</span><span class="bc">Yes, I do.</span><span class="cl">Calling Mark now…</span></div></li>
 <li><div class="sx"><span class="who">Handled by me</span><h3>Appointment setting</h3><p>Serious homeowners are booked straight onto your calendar.</p></div><div class="vz bk"><b>Thu, 5:00 PM</b><span>Estimate booked</span><em>✓</em></div></li>
 <li><div class="sx"><span class="who">Handled by me</span><h3>Reminders</h3><p>Reminders go out before the visit, so booked homeowners actually show up.</p></div><div class="vz rm"><svg viewBox="-6 -8 58 62" aria-hidden="true"><use href="#gh"/></svg><div><div class="nh"><b>Reminder</b><span>tomorrow</span></div><p>Your estimate is tomorrow at 5:00 PM. See you then.</p></div></div></li>
 <li class="goal"><div class="sx"><span class="who you">Your estimator</span><h3>A seated appointment</h3><p>A homeowner at the table, your estimator in the room, and a real shot at closing the job.</p></div><div class="vz st"><b>Mark T.</b><span>At the table with your estimator</span><em>Seated ✓ Counts toward your 8</em></div></li>
@@ -302,8 +317,19 @@ html body .rv.in{opacity:1;transform:none}
 </section>
 
 <section class="sec cream">
-<div class="wrap">
+<div class="wrap qgrid">
 <p class="quote">Wake up knowing your crews are booked and your calendar is full of <em>homeowners who actually show up.</em></p>
+<div class="week">
+<div class="wkh"><svg viewBox="-6 -8 58 62" aria-hidden="true"><use href="#gh"/></svg><b>Your week</b><span>Seated ✓</span></div>
+<ul>
+<li><b>Mon</b><span>5:00 PM · Estimate</span><i>✓</i></li>
+<li><b>Tue</b><span>10:00 AM · Estimate</span><i>✓</i></li>
+<li><b>Wed</b><span>5:30 PM · Estimate</span><i>✓</i></li>
+<li><b>Thu</b><span>5:00 PM · Estimate</span><i>✓</i></li>
+<li><b>Fri</b><span>1:00 PM · Estimate</span><i>✓</i></li>
+</ul>
+<div class="wkf"><span>5 seated</span><span>0 no-shows</span></div>
+</div>
 </div>
 </section>
 
@@ -313,7 +339,7 @@ html body .rv.in{opacity:1;transform:none}
 <div>
 <span class="lb">The guarantee</span>
 <h2><span class="hl">8+ seated appointments</span> in 30 days, or you don’t pay.</h2>
-<p>If I don’t put at least 8 homeowners at the table with your estimator within 30 days of your ads going live, you don’t pay my fee.</p>
+<p>If I don’t put 8 homeowners at the table with your estimator within 30 days of your ads going live, you don’t pay my fee.</p>
 </div>
 <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="No ghosting guarantee seal"><circle cx="100" cy="100" r="96" fill="#8A5A34"/><circle cx="100" cy="100" r="60" fill="none" stroke="#F6F1E7" stroke-width="2" stroke-dasharray="4 5"/><path id="rg" d="M100 100m-77 0a77 77 0 1 1 154 0a77 77 0 1 1-154 0" fill="none"/><text font-family="Montserrat,ui-sans-serif,sans-serif" font-size="14" font-weight="800" fill="#F6F1E7"><textPath href="#rg" textLength="470" lengthAdjust="spacing">NO GHOSTING GUARANTEE • 8+ IN 30 DAYS • </textPath></text><g transform="translate(63 60) scale(1.6)" style="color:#24473A"><g class="gw"><use href="#gh"/></g></g></svg>
 <div class="stats"><div><b>8+</b><span>seated appointments</span></div><div><b>30</b><span>days from your ads going live</span></div><div><b>$0</b><span>my fee if I miss</span></div></div>
@@ -329,7 +355,7 @@ html body .rv.in{opacity:1;transform:none}
 <a class="btn" href="#book">Book a strategy call</a></div>
 <div class="faq">
 <details open><summary>What counts as a seated appointment?</summary><p>A seated appointment is when the homeowner shows up and sits down with your estimator for the estimate. That's the only kind that counts toward the 8. I'm not counting clicks, leads, or bookings. I'm counting what happens at your table. No-shows don't count, and you never pay for them.</p></details>
-<details><summary>What does "you don't pay" actually mean?</summary><p>It means my service fee. If I don't get you at least 8 seated appointments in 30 days, you don't pay me. The ad spend is separate. That's the budget that pays Meta to show your ads, and it's your cost either way. I build and run the ads, reply to inquiries, filter out the people who aren't serious, and book the rest onto your calendar.</p></details>
+<details><summary>What does "you don't pay" actually mean?</summary><p>It means my service fee. If I don't get you 8 seated appointments in 30 days, you don't pay me. The ad spend is separate. That's the budget that pays Meta to show your ads, and it's your cost either way. I build and run the ads, reply to inquiries, filter out the people who aren't serious, and book the rest onto your calendar.</p></details>
 <details><summary>When do the 30 days start?</summary><p>I spend the first 7 days launching and testing your ads. Once they're live and tuned, your 30-day guarantee starts. Any seated appointments from the test week count toward your 8. I'll confirm the exact start date with you in writing before we begin.</p></details>
 <details><summary>How much should I plan for ad spend, and whose account is it?</summary><p>Plan on about $2,500 or more for the 30 days. That's the budget it usually takes to bring in enough homeowners for 8 seated appointments. We'll set the exact number on the call, based on your market. The ads run from your own ad account, on your card. You keep ownership of the account, your Page, and the billing. I get partner access to run the campaigns, and you can see every dollar spent.</p></details>
 <details><summary>What do you need from my team?</summary><p>Not much, because I handle follow-up with every homeowner until they're at your table. I need three things from you. Keep your calendar open for the slots I book, run the appointments, and mark each visit as held or no-show so we both have the same count. The guarantee pauses if visits get cancelled on your side, the budget changes, or the ads are paused.</p></details>
@@ -357,7 +383,7 @@ html body .rv.in{opacity:1;transform:none}
 <div class="wrap">
 <div class="form">
 <h2>Book your strategy call</h2>
-<p>30 minutes. We look at your market and your crew capacity, and I’ll tell you straight whether it’s a fit.</p>
+<p>15 minutes. We look at your market and your crew capacity, and I’ll tell you straight whether it’s a fit.</p>
 <div class="embed"><!-- Calendly inline widget begin -->
 <div class="calendly-inline-widget" data-url="https://calendly.com/moryan038/discovery-call-with-ryan?hide_gdpr_banner=1" style="min-width:320px;height:700px;"></div>
 <!-- Calendly inline widget end --></div>
@@ -411,7 +437,6 @@ if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(
 <script>
 (function(){var hv=document.getElementById('video');if(!hv)return;
 var box=hv.querySelector('.vid'),src=(box.getAttribute('data-src')||'').trim(),ok=/^https:\/\//.test(src);
-if(!ok&&location.search.indexOf('preview')<0&&location.protocol!=='file:'){hv.hidden=true;document.querySelector('.hgrid').classList.add('novid');return}
 box.querySelector('.play').addEventListener('click',function(){if(!ok)return;
 var f=document.createElement('iframe');f.src=src+(src.indexOf('?')<0?'?':'&')+'autoplay=1';f.title='Intro video from Ryan';
 f.allow='autoplay; fullscreen; picture-in-picture';f.setAttribute('allowfullscreen','');box.innerHTML='';box.appendChild(f)});
